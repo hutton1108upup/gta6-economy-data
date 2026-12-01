@@ -1,0 +1,39 @@
+{
+  "name": "GTA 6 Story Mode Economy Reference Dataset",
+  "source": "https://leonidaplanner.com/",
+  "last_verified": "2026-12-01",
+  "buckme_caps_usd": {
+    "pocket_cash": 20000,
+    "chapter_1_checking": 15000,
+    "chapter_2_checking": 100000,
+    "chapter_3_checking": 500000,
+    "chapter_4_checking": 2000000,
+    "family_savings_one_way": 2000000
+  },
+  "fence_rates": {
+    "chapter_3_tyrone_narcotics": 1.0,
+    "chapter_3_yasmani_jewelry": 1.0,
+    "chapter_3_yasmani_marked_bills": 1.0,
+    "partner_auto_fence": 0.6,
+    "chapter_2_dunk": 0.68,
+    "chapter_1_drop_box": 0.55
+  },
+  "bank_tiers_usd": {
+    "small_banks_verified_count": 14,
+    "small_bank_gross_range": [15000, 35000],
+    "large_vaults_verified_count": 8,
+    "large_vault_gross_range": [65000, 205000],
+    "yasmani_vault_tip_cost": 10000
+  },
+  "top_fixed_safe_codes": [
+    { "location": "La Cascara Motel", "region": "Port Gellhorn", "code": "6969" },
+    { "location": "Brooks Boatworks", "region": "Port Gellhorn", "code": "6823" },
+    { "location": "Kingpin Bowling", "region": "Port Gellhorn", "code": "0300" }
+  ],
+  "best_ending_meet_abe": {
+    "family_savings_required_usd": 2000000,
+    "liquid_checking_fee_usd": 150000,
+    "criminal_profile_required": "Professional (Both Jason & Lucia)",
+    "relationship_level_required": "4/4 Hot Together"
+  }
+}
